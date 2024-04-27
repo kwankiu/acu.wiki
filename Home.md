@@ -10,10 +10,10 @@ This is where you will be able to find documentations on how to use ACU.
 * [Installation](https://github.com/kwankiu/acu/wiki/Installation) - How to install ACU?
 * [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
 ### Documentations
-* [System & Performance](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
-* [Packages & Repositories](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
-* [Localization & User Accounts](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
-* [ACU Configurations & APIs](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [System & Performance](https://github.com/kwankiu/acu/wiki/Usage) -  Configure system settings, utilites & infomation, Tweak SoC Performance, Fan Speed, etc.
+* [Packages & Repositories](https://github.com/kwankiu/acu/wiki/Usage) - Upgrade or downgrade packages, Manage packages repositories 
+* [Localization & User Accounts](https://github.com/kwankiu/acu/wiki/Usage) - Configuring Locales, Fonts, Date & Time, User Accounts, etc.
+* [ACU Configurations & APIs](https://github.com/kwankiu/acu/wiki/Usage) - Configuring & Customizing ACU, using ACU as a tool/API.
 
 ## About this project
 ### This project ([ACU](https://github.com/kwankiu/acu)) is a community-built tool designed for managing configurations and packages on Arch Linux ARM (Aarch64).
