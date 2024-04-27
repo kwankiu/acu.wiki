@@ -9,6 +9,7 @@ This is where you will be able to find documentations on how to use ACU.
 ### Getting started
 * [Installation](https://github.com/kwankiu/acu/wiki/Installation) - How to install ACU?
 * [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [ACU Apps](https://github.com/kwankiu/acu/wiki/Usage) - A customizable Apps Store for Arch Linux ARM
 ### Documentations
 * [System & Performance](https://github.com/kwankiu/acu/wiki/Usage) -  Configure system settings, utilites & infomation, Tweak SoC Performance, Fan Speed, etc.
 * [Packages & Repositories](https://github.com/kwankiu/acu/wiki/Usage) - Upgrade or downgrade packages, Manage packages repositories 
