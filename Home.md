@@ -10,9 +10,13 @@ This is where you will be able to find documentations on how to use ACU.
 * [Installation](https://github.com/kwankiu/acu/wiki/Installation) - How to install ACU?
 * [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
 ### Documentations
-* [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
-* [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
-* [Usage](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [System Maintenance](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [Manage Packages](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [Performance](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [Localization](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [User Accounts](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [ACU Configurations](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
+* [ACU Parser](https://github.com/kwankiu/acu/wiki/Usage) - Basics and how to use ACU
 
 ## About this project
 ### This project ([ACU](https://github.com/kwankiu/acu)) is a community-built tool designed for managing configurations and packages on Arch Linux ARM (Aarch64).
