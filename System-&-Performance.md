@@ -46,6 +46,11 @@ acu flash-bootloader <bootloader> <disk>
 ## Copy System (Coming Soon)
 
 ⚠️ This feature is currently work-in-progress.
+It aims to:
+- Move/clone the system to another disk
+- Backup the system as an image
+- Restore an image to a disk
+- And more
 
 This feature allows you to move, backup, and restore your system between disks or image files. It currently utilizes the "partimage" utility.
 
@@ -59,12 +64,12 @@ To use this feature:
 
 Command-line option:
 ```
-acu system-performance copy-system
+acu copy-system
 ```
 
 ## System Information
 
-This feature displays detailed information about your system, similar to the "neofetch" command. It shows basic information about your system/device such as OS, Host, Kernel, Uptime, Packages installed, Shell, DE, Terminal, CPU, Memory, Storage, GPU, Display resolution, and more.
+This feature displays detailed information about your system, similar to `neofetch`. It shows basic information about your system/device such as OS, Host, Kernel, Uptime, Packages installed, Shell, DE, Terminal, CPU, Memory, Storage, GPU, Display resolution, and more.
 
 To use this feature:
 
@@ -73,18 +78,10 @@ To use this feature:
 3. Select the "System Information" option.
 4. The system information will be displayed on the screen.
 
-You can also include an image with the system information:
-
-```
-acu system-performance system-info --with-image
-```
-
-This will generate a screenshot of the system information and display it alongside the textual details.
-
 Command-line option:
+
 ```
-acu system-performance system-info
-acu system-performance system-info --with-image
+acu system-info
 ```
 
 ## SoC Profile
@@ -107,7 +104,7 @@ To use this feature:
 
 Command-line option:
 ```
-acu system-performance soc-profile [performance|ondemand|powersave|system-default]
+acu soc-profile [performance|ondemand|powersave|system-default]
 ```
 
 ## HW Monitor
@@ -123,5 +120,5 @@ To use this feature:
 
 Command-line option:
 ```
-acu system-performance hw-monitor
+acu hw-monitor
 ```
