@@ -1,4 +1,5 @@
-## Sounds cool. How do I Install it?
+## ⚠️ This wiki is work-in-progress, the provided infomation may be incorrect.
+## How do I Install ACU?
 
 The configuration utility is pre-installed with Arch Linux installed and provided by this [archlinux-installer](https://github.com/kwankiu/archlinux-installer)
 
