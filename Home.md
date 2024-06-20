@@ -19,7 +19,7 @@ This is where you will be able to find documentations on how to use ACU.
 
 ## About this project
 ### This project ([ACU](https://github.com/kwankiu/acu)) is a community-built tool designed for managing configurations and packages on Arch Linux ARM (Aarch64).
-![ACU Logo](https://github.com/kwankiu/acu/blob/dev/example/acu.png)
+![ACU Logo](https://github.com/kwankiu/acu/blob/main/examples/acu.png)
 
 
 ## What is acu?
